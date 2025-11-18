@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+#main {
+    display: flex;
+    gap: 20px;
+}
+
+#courseList {
+    width: 30%;
+    border-right: 1px solid #ccc;
+}
+
+.courseItem {
+    border: 1px solid #ccc;
+    padding: 10px;
+    cursor: pointer;
+    margin-bottom: 5px;
+    background: #f8f8f8;
+}
+
+.courseItem:hover {
+    background: #e6e6e6;
+}
+
+#courseDetails {
+    width: 65%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background: #fafafa;
+}
+
+label {
+    margin-right: 20px;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
